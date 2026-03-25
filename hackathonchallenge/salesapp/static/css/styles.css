@@ -2,7 +2,7 @@ body{
     background-color:#354149;
     color:#FEFEFA;
 }
-.container{
+.card{
     background-color:#2A3439;
     color:#FEFEFA;
 }
@@ -10,6 +10,16 @@ body{
     background-color:#2A3439;
     color:#FEFEFA;
 }
-.topnav .hover{
-    color:#FDEE00;
+.nav-link:hover{
+    color:#FDEE00 !important;
+}
+
+.my-btn {
+  background-color: #FDEE00;
+  color: #FEFEFA;
+  border: none;
+}
+.my-btn:hover {
+  background-color: #FFD700;
+  color: #FEFEFA;
 }
