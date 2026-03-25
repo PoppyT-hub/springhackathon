@@ -1,0 +1,15 @@
+body{
+    background-color:#354149;
+    color:#FEFEFA;
+}
+.container{
+    background-color:#2A3439;
+    color:#FEFEFA;
+}
+.topnav{
+    background-color:#2A3439;
+    color:#FEFEFA;
+}
+.topnav .hover{
+    color:#FDEE00;
+}
